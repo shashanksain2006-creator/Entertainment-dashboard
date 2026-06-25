@@ -1,0 +1,309 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Inter', 'Segoe UI', sans-serif;
+  background: linear-gradient(135deg, #1a1a2e, #16213e); /* upgraded */
+  min-height: 100vh;
+  color: #e0e0e0;
+}
+
+/* Container */
+.container {
+  padding: 40px 20px;
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.container h1 {
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: #ffffff;
+  margin-bottom: 10px;
+  letter-spacing: -0.5px;
+}
+
+.container > p {
+  color: #888888;
+  margin-bottom: 40px;
+  font-size: 1rem;
+}
+
+/* Layout */
+.main-layout {
+  display: flex;
+  gap: 50px;
+  align-items: flex-start;
+}
+
+.movies-section {
+  flex: 1;
+  min-width: 0;
+}
+
+.form-section {
+  width: 380px;
+  flex-shrink: 0;
+}
+
+/* Header */
+.section-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 25px;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+/* Search */
+.search-bar {
+  padding: 12px 18px;
+  border-radius: 8px;
+  border: 1px solid #333333;
+  background: #252540;
+  color: #ffffff;
+  font-size: 0.95rem;
+  width: 100%;
+  max-width: 280px;
+  transition: all 0.2s ease;
+}
+
+.search-bar::placeholder {
+  color: #666666;
+}
+
+.search-bar:focus {
+  outline: none;
+  border-color: #4a90d9;
+  background: #2a2a4a;
+  box-shadow: 0 0 8px rgba(74,144,217,0.3); /* added glow */
+}
+
+/* Button */
+.btn {
+  display: inline-block;
+  padding: 12px 28px;
+  background: linear-gradient(135deg, #4a90d9, #6aa9ff); /* upgraded */
+  color: #ffffff;
+  border-radius: 8px;
+  font-weight: 600;
+  font-size: 0.95rem;
+  border: none;
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+
+.btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 18px rgba(74,144,217,0.4); /* added depth */
+}
+
+/* Grid */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 25px;
+}
+
+/* Card */
+.card {
+  background: rgba(37,37,64,0.85); /* glass effect */
+  padding: 24px;
+  border-radius: 12px;
+  transition: all 0.25s ease;
+  border: 1px solid #333355;
+  position: relative;
+  backdrop-filter: blur(8px);
+}
+
+.card:hover {
+  transform: translateY(-6px);
+  border-color: #4a90d9;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.4); /* added */
+}
+
+/* Delete button */
+.delete-btn {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  background: transparent;
+  border: none;
+  color: #666666;
+  font-size: 1.5rem;
+  cursor: pointer;
+  width: 28px;
+  height: 28px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  transition: all 0.2s ease;
+}
+
+.delete-btn:hover {
+  background: #c0392b;
+  color: #ffffff;
+}
+
+/* Rating Wheel */
+.rating-wheel-container {
+  position: relative;
+  width: 60px;
+  height: 60px;
+  margin-top: 15px;
+}
+
+.rating-wheel {
+  width: 100%;
+  height: 100%;
+  transform: rotate(-90deg);
+}
+
+.wheel-bg {
+  fill: none;
+  stroke: #333355;
+  stroke-width: 8;
+}
+
+.wheel-progress {
+  fill: none;
+  stroke: #4a90d9;
+  stroke-width: 8;
+  stroke-linecap: round;
+  transition: stroke-dasharray 0.5s ease;
+  filter: drop-shadow(0 0 6px rgba(74,144,217,0.6)); /* glow */
+}
+
+.rating-text {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  font-weight: 700;
+  font-size: 1rem;
+  color: #ffffff;
+}
+
+/* Text */
+.card h3 {
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: #ffffff;
+  margin-bottom: 12px;
+}
+
+.card p {
+  color: #999999;
+  margin: 8px 0;
+  font-size: 0.9rem;
+}
+
+/* Form */
+.form-container {
+  padding: 30px;
+  background: rgba(37,37,64,0.9);
+  border-radius: 12px;
+  border: 1px solid #333355;
+  backdrop-filter: blur(10px);
+}
+
+.form-container h2 {
+  font-size: 1.4rem;
+  font-weight: 600;
+  color: #ffffff;
+  margin-bottom: 25px;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+/* Inputs + Dropdown (your design preserved + improved) */
+input, select {
+  padding: 14px 16px;
+  border-radius: 8px;
+  border: 1px solid #333355;
+  background: #1a1a2e;
+  color: #ffffff;
+  font-size: 1rem;
+  font-family: inherit;
+  transition: 0.2s;
+}
+
+input::placeholder {
+  color: #666666;
+}
+
+input:focus, select:focus {
+  outline: none;
+  border-color: #4a90d9;
+  box-shadow: 0 0 8px rgba(74,144,217,0.3); /* added */
+}
+
+/* Dropdown arrow */
+select {
+  cursor: pointer;
+  appearance: none;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 12 12'%3E%3Cpath fill='%23888' d='M6 8L1 3h10z'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 16px center;
+}
+
+/* Dropdown options */
+select option {
+  background: #1a1a2e;
+  color: #ffffff;
+}
+
+/* Submit */
+button[type="submit"] {
+  padding: 14px;
+  border-radius: 8px;
+  border: none;
+  background: linear-gradient(135deg, #27ae60, #2ecc71);
+  color: #ffffff;
+  cursor: pointer;
+  font-size: 1rem;
+  font-weight: 600;
+  transition: 0.25s;
+}
+
+button[type="submit"]:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 18px rgba(46,204,113,0.4);
+}
+
+/* Empty */
+.empty-state {
+  color: #666666;
+  padding: 40px;
+  text-align: center;
+  font-size: 1rem;
+}
+
+/* Responsive */
+@media (max-width: 1000px) {
+  .main-layout {
+    flex-direction: column;
+  }
+
+  .form-section {
+    width: 100%;
+  }
+
+  .section-header {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .search-bar {
+    max-width: 100%;
+  }
+}
